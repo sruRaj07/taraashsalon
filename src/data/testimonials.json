@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Riya S.",
+    "service": "Haircut & Styling",
+    "quote": "Amazing haircut and styling. The team understood exactly what I wanted and the finish felt premium.",
+    "rating": 5
+  },
+  {
+    "name": "Aishwarya M.",
+    "service": "Bridal Makeup",
+    "quote": "My bridal makeup looked elegant in person and flawless in photos. Super professional staff and a calming experience.",
+    "rating": 5
+  },
+  {
+    "name": "Neha P.",
+    "service": "Hair Spa",
+    "quote": "The hair spa completely revived my dry hair. Beautiful salon ambience and excellent consultation from start to finish.",
+    "rating": 5
+  }
+]

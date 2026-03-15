@@ -1,0 +1,33 @@
+{
+  "businessName": "TaRaash Salon",
+  "tagline": "Premium Hair & Beauty Experience in HSR Layout",
+  "location": "HSR Layout Sector 3, Bengaluru, Karnataka, India",
+  "phone": "+91 9845247433",
+  "whatsapp": "919845247433",
+  "hours": "10:00 AM - 8:00 PM",
+  "mapQuery": "TaRaash Salon HSR Layout Sector 3 Bengaluru Karnataka India",
+  "heroStats": [
+    { "label": "Luxury Services", "value": "10+" },
+    { "label": "Happy Clients", "value": "2.5k" },
+    { "label": "Beauty Experts", "value": "8" }
+  ],
+  "offers": {
+    "label": "First Visit Offer",
+    "title": "20% Off Hair Spa",
+    "subtitle": "Free hair consultation for every first-time guest."
+  },
+  "seo": {
+    "title": "TaRaash Salon | Premium Hair & Beauty Salon in HSR Layout Bangalore",
+    "description": "Professional salon in HSR Layout Bangalore offering haircuts, hair spa, keratin treatments, bridal makeup and skin services.",
+    "keywords": [
+      "salon in HSR Layout",
+      "best salon Bangalore",
+      "hair spa HSR Layout",
+      "bridal makeup Bangalore"
+    ]
+  },
+  "socialProof": {
+    "rating": "4.9/5",
+    "reviews": "320+"
+  }
+}
